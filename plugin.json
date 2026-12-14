@@ -1,6 +1,6 @@
 {
   "name": "tailwind",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Tailwind CSS v4 conventions: CSS-first theming, design tokens, variants and class hygiene.",
   "author": {
     "name": "Aotus"
